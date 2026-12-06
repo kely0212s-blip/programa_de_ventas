@@ -1,0 +1,20 @@
+{
+    "name": "app/pos-sistema-ventas",
+    "description": "Sistema de Punto de Venta (POS)",
+    "type": "project",
+    "autoload": {
+        "psr-4": {
+            "App\\Pos\\": "app/"
+        }
+    },
+    "authors": [
+        {
+            "name": "POS",
+            "email": "pos@sistema.com"
+        }
+    ],
+    "minimum-stability": "beta",
+    "require": {
+        "php": ">=7.4"
+    }
+}
